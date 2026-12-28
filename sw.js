@@ -1,5 +1,5 @@
 /* scorta - funzionamento senza rete: prima la copia salvata, poi la rete */
-const V = 'scorta-0.1-dc7f47727f';
+const V = 'scorta-0.2-3b030480ea';
 const FILE = ['./', 'index.html', 'manifest.webmanifest', 'icona-192.png', 'icona-512.png', 'icona-maskable.png', 'apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(FILE))));
 self.addEventListener('activate', e => e.waitUntil(
